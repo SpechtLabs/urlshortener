@@ -51,8 +51,8 @@ github.com/gin-contrib/zap v1.1.12 h1:mVGhJy+v6c7Mixpek8nktueRJ+SUmn3QlSi36yMWH3
 github.com/gin-contrib/zap v1.1.12/go.mod h1:r0xPluMCxqZJhreXDe2zEcLEgE8iWbTE0xL5kE7gryM=
 github.com/gin-gonic/contrib v0.0.0-20260101091603-d12f07a9136b h1:bB9iNoDhFROcjyVhpplzXcrZjQDlPMRW48cQa+IoFtU=
 github.com/gin-gonic/contrib v0.0.0-20260101091603-d12f07a9136b/go.mod h1:iqneQ2Df3omzIVTkIfn7c1acsVnMGiSLn4XF5Blh3Yg=
-github.com/gin-gonic/gin v1.12.0 h1:b3YAbrZtnf8N//yjKeU2+MQsh2mY5htkZidOM7O0wG8=
-github.com/gin-gonic/gin v1.12.0/go.mod h1:VxccKfsSllpKshkBWgVgRniFFAzFb9csfngsqANjnLc=
+github.com/gin-gonic/gin v1.13.0 h1:a8uvyImj3VM1vHlkAuJB8f4/pr9CnhLzMrtb2+k3pM8=
+github.com/gin-gonic/gin v1.13.0/go.mod h1:DijFdufvGXd3nufnURJANBPLspsNSKf0Rsvc0ATWeRQ=
 github.com/gkampitakis/ciinfo v0.3.5 h1:DBDxDsyaU4NPX5cP9xb0GtrexgeVHprzN3GnJnESv4g=
 github.com/gkampitakis/ciinfo v0.3.5/go.mod h1:1NIwaOcFChN4fa/B0hEBdAb6npDlFL8Bwx4dfRLRqAo=
 github.com/gkampitakis/go-snaps v0.5.26 h1:VfkeOaXuasUbZlG9iS+e5yzFeVpmtLmAJnaDYTPq0wI=
@@ -163,10 +163,10 @@ github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee h1:W5t00kpgFd
 github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee/go.mod h1:yWuevngMOJpCy52FWWMvUC8ws7m/LJsjYzDa0/r8luk=
 github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 h1:C3w9PqII01/Oq1c1nUAm88MOHcQC9l5mIlSMApZMrHA=
 github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822/go.mod h1:+n7T8mK8HuQTcFwEeznm/DIxMOiR9yIdICNftLE1DvQ=
-github.com/onsi/ginkgo/v2 v2.40.2 h1:qWcbcCGgut+374AZTtMeuQlyrbIALqsgQ/Mt07Ci0yI=
-github.com/onsi/ginkgo/v2 v2.40.2/go.mod h1:DT/+EFpB5qnMjbiNcNlC3JmV9eyevTF2S54dNGLOaAQ=
-github.com/onsi/gomega v1.47.4 h1:0byCqnpv40rM3o3BB5r7rf0cAMgB1zrGImTDiD1ml2U=
-github.com/onsi/gomega v1.47.4/go.mod h1:1AlNjg7LlWHAPZ1sb4dQZajlE80od5Z2gJzxToZVsxk=
+github.com/onsi/ginkgo/v2 v2.40.3 h1:+P//YQWSxXAj/LJewl1pbdVN9PDIBfr/mTNxp8HEJX0=
+github.com/onsi/ginkgo/v2 v2.40.3/go.mod h1:DT/+EFpB5qnMjbiNcNlC3JmV9eyevTF2S54dNGLOaAQ=
+github.com/onsi/gomega v1.47.5 h1:e1cmco+NPQKOGXyXjHfuSIP7ZpBgRSm4g1QivrUjJT0=
+github.com/onsi/gomega v1.47.5/go.mod h1:1AlNjg7LlWHAPZ1sb4dQZajlE80od5Z2gJzxToZVsxk=
 github.com/pelletier/go-toml/v2 v2.4.3 h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY=
 github.com/pelletier/go-toml/v2 v2.4.3/go.mod h1:2gIqNv+qfxSVS7cM2xJQKtLSTLUE9V8t9Stt+h56mCY=
 github.com/pkg/errors v0.9.1 h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=
